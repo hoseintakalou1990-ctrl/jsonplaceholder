@@ -3,6 +3,7 @@
   const App = () => {
     return (
       <div>
+        <span>سلام بر تو</span>
         
       </div>
     )
